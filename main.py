@@ -1,3 +1,4 @@
+"""
 Engineering Calculator: Axial stress, strain, and elongation of a straight bar.
 
 Units:
